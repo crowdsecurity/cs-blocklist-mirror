@@ -1,4 +1,4 @@
-ARG GOVERSION=1.25
+ARG GOVERSION=1.26
 
 FROM golang:${GOVERSION}-alpine AS build
 

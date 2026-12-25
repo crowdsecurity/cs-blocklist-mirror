@@ -2,6 +2,8 @@ module github.com/crowdsecurity/cs-blocklist-mirror
 
 go 1.25.2
 
+toolchain go1.26.12
+
 require (
 	github.com/crowdsecurity/crowdsec v1.7.3
 	github.com/crowdsecurity/go-cs-bouncer v0.0.19
